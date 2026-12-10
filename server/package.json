@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "node --watch index.js",
     "start": "nodemon index.js",
-    "seed": "node seed.js"
+    "seed": "node seed.js",
+    "test": "jest --runInBand"
   },
   "engines": {
     "node": ">=22"
@@ -21,5 +22,8 @@
     "mongoose": "^8.24.12",
     "multer": "^2.5.0",
     "nodemon": "^3.1.14"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
   }
 }
